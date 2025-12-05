@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mon mini-blog : Prague</title>
+  <style>
+    body { font-family: Arial, sans-serif; line-height: 1.6; padding: 20px; }
+    .lieu { margin-bottom: 40px; }
+    .lieu img { max-width: 100%; height: auto; border: 1px solid #ccc; }
+    .lieu h2 { margin-top: 0; }
+    nav { margin-bottom: 30px; }
+    nav a { margin-right: 15px; text-decoration: none; color: #007BFF; }
+    nav a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+
+  <h1>Découvrir Prague 🌍</h1>
+
+  <nav>
+    <a href="#charles-bridge">Pont Charles</a>
+    <a href="#old-town-square">Vieille Ville (Old Town Square)</a>
+    <a href="#st-vitust-cathedral">Cathédrale Saint-Guy / château</a>
+    <a href="#fun-dancing-house">Fun : Dancing House</a>
+  </nav>
+
+  <!-- Lieu 1 -->
+  <div class="lieu" id="charles-bridge">
+    <h2>Pont Charles (Charles Bridge)</h2>
+    <a href="https://www.prague.eu/en/object/places/93/charles-bridge-karl%C5%AFv-most" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Charles_Bridge_at_sunrise.jpg" alt="Pont Charles Prague">
+    </a>
+    <p>
+      Le Pont Charles est un des symboles de Prague, un pont médiéval piéton, orné de statues et traversant la Vltava. :contentReference[oaicite:1]{index=1}  
+      Il faut essayer d’y aller au lever du soleil ou tard le soir pour éviter la foule et profiter de vues superbes. :contentReference[oaicite:2]{index=2}
+    </p>
+  </div>
+
+  <!-- Lieu 2 -->
+  <div class="lieu" id="old-town-square">
+    <h2>Vieille Ville & Old Town Square + Prague Astronomical Clock</h2>
+    <a href="https://www.prague.eu/en/object/places/282/old-town-square-the-astronomical-clock" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8b/Prague_Old_Town_Square_panorama.jpg" alt="Old Town Square Prague">
+    </a>
+    <p>
+      La Vieille Ville est le cœur historique de Prague, avec des bateaux bâtiments baroques ou gothiques, des églises et sa fameuse horloge astronomique. :contentReference[oaicite:5]{index=5}  
+      L’horloge astronomique vaut le détour — chaque heure, des animations attirent de nombreux curieux. :contentReference[oaicite:6]{index=6}
+    </p>
+  </div>
+
+  <!-- Lieu 3 -->
+  <div class="lieu" id="st-vitust-cathedral">
+    <h2>St. Vitus Cathedral (et le château de Prague)</h2>
+    <a href="https://www.hrad.cz/en/prague-castle-for-visitors" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/St_Vitus_Cathedral_Prague_night.jpg" alt="St. Vitus Cathedral Prague">
+    </a>
+    <p>
+      La Cathédrale Saint-Guy est un joyau de l’architecture gothique et fait partie du complexe du château de Prague — un incontournable pour son importance historique et ses vues sur la ville. :contentReference[oaicite:8]{index=8}
+    </p>
+  </div>
+
+  <!-- Lieu fun / original -->
+  <div class="lieu" id="fun-dancing-house">
+    <h2>Fun / Architecture moderne : Dancing House</h2>
+    <a href="https://en.wikipedia.org/wiki/Dancing_House" target="_blank">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/2/2e/Dancing_House_Prague_Night.jpg" alt="Dancing House Prague">
+    </a>
+    <p>
+      Dancing House — un bâtiment moderne, d’architecture très originale, qui tranche avec le style ancien de Prague. Voir ce mélange d’ancien et de nouveau donne une perspective intéressante de la ville. :contentReference[oaicite:10]{index=10}
+    </p>
+  </div>
+
+  <hr>
+
+  <h2>Quelques mots utiles en tchèque 🇨🇿</h2>
+  <ul>
+    <li><strong>Bonjour / Bonsoir</strong> : „Dobrý den“ / „Dobrý večer“</li>
+    <li><strong>Merci</strong> : „Děkuji“</li>
+    <li><strong>Oui / Non</strong> : „Ano“ / „Ne“</li>
+    <li><strong>S’il vous plaît</strong> : „Prosím“</li>
+    <li><strong>Excusez-moi</strong> : „Promiňte“</li>
+    <li><strong>Au revoir</strong> : „Na shledanou“</li>
+  </ul>
+
+</body>
+</html>

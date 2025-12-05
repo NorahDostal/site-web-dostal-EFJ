@@ -1,0 +1,115 @@
+/* --- IMAGE DE FOND GLOBALE --- */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+  background-image: url("https://upload.wikimedia.org/wikipedia/commons/a/a6/Prague_collage.png");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: #ecca62;
+}
+
+/* --- CONTENEUR SEMI-TRANSPARENT --- */
+.main-content {
+  background-color: rgba(226, 77, 18, 0.65);
+  padding: 40px;
+  max-width: 1200px;
+  margin: auto;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 40px;
+  font-size: 2.5em;
+}
+
+/* --- GRILLE DES LIEUX --- */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+}
+
+/* --- CARTES DES LIEUX --- */
+.card {
+  background: rgba(62, 27, 3, 0.342);
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  backdrop-filter: blur(3px);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+  cursor: pointer;
+  border: 2px solid #efd0ad;
+  transition: 0.3s;
+}
+
+.card img:hover {
+  transform: scale(1.05);
+  border-color: #220c02de;
+}
+
+.card h2 {
+  margin-top: 15px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+/* --- TITRE DE LA SECTION --- */
+h2 {
+  margin-top: 40px;
+  font-size: 2em;
+  text-align: center;
+  color: #200f02d0;
+}
+
+/* --- LIGNE DE SÉPARATION --- */
+hr {
+  border: none;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.4);
+  margin: 40px 0;
+  border-radius: 2px;
+}
+
+/* --- LISTE DES MOTS EN TCHÈQUE --- */
+ul {
+  list-style-type: none;
+  padding: 0;
+  max-width: 600px;
+  margin: 0 auto;           /* centre la liste */
+  background: rgba(235, 235, 235, 0.666);
+  padding: 25px;
+  border-radius: 10px;
+  backdrop-filter: blur(3px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+/* --- ÉLÉMENTS DE LA LISTE --- */
+ul li {
+  padding: 10px 0;
+  font-size: 1.1em;
+  border-bottom: 1px solid rgba(36, 24, 2, 0.2);
+}
+
+/* Enlève la dernière bordure */
+ul li:last-child {
+  border-bottom: none;
+}
+
+/* Texte en gras (les mots français) */
+ul li strong {
+  color: #291002ef;
+  font-weight: bold;
+}
+
